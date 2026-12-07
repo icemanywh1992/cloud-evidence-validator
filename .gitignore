@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+.env
+*.pem
+*.key
+infra/validator.zip
